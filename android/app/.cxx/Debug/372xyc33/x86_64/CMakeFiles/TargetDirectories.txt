@@ -1,0 +1,2 @@
+C:/Users/Claudia/Progetti/dima_project/android/app/.cxx/Debug/372xyc33/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/Claudia/Progetti/dima_project/android/app/.cxx/Debug/372xyc33/x86_64/CMakeFiles/rebuild_cache.dir
